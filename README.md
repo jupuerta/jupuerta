@@ -14,7 +14,7 @@ I build APIs and microservices with C# and .NET, and I care about clean code and
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**Bondstone**](https://github.com/jupuerta/SearchingAlgorithms) | Whiteboard-style tool to draw software architectures and get automatic analysis: single points of failure, synchronous dependency chains, missing resilience and an Architecture Score. | .NET 8 · Clean Architecture · EF Core · PostgreSQL · React + TypeScript · Docker |
+| [**Bondstone**](https://bondstone.dev) | Whiteboard-style tool to draw software architectures and get automatic analysis: single points of failure, synchronous dependency chains, missing resilience and an Architecture Score. | .NET 8 · Clean Architecture · EF Core · PostgreSQL · React + TypeScript · Docker |
 | [**SearchingAlgorithms**](https://github.com/jupuerta/SearchingAlgorithms) | Interactive A\* pathfinding visualizer: set start/end points, draw barriers and watch the algorithm explore nodes and find the shortest path. | C# · ASP.NET Core · .NET 8 |
 | [**RefactoringExercises**](https://github.com/jupuerta/RefactoringExercises) | Code review and refactoring katas: taking deliberately bad code full of smells and turning it into clean, testable solutions. Practising SOLID, domain modeling, dependency injection and design patterns. | C# · .NET 8 |
 | [**AzureServicesWeb**](https://github.com/jupuerta/AzureServicesWeb) | Web app that reads data from Azure Blob Storage containers (via SAS tokens) and runs it through Azure AI services: text sentiment analysis, OCR on images and object detection. Services layer built on a shared interface + abstract base class so controllers only pass data to the views. | C# · ASP.NET Core MVC · Azure Storage · Azure AI Language & Vision |
